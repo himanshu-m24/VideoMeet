@@ -477,7 +477,7 @@ export default function VideoMeetComponent() {
                 </div> :
 
 
-                <div className={styles.meetVideoContainer}>
+                <div className={`${styles.meetVideoContainer} ${showModal ? styles.chatOpen : ""}`}>
 
                     {showModal ? <div className={styles.chatRoom}>
 
@@ -501,7 +501,15 @@ export default function VideoMeetComponent() {
                             </div>
 
                             <div className={styles.chattingArea}>
-                                <TextField value={message} onChange={handleMessage} id="chat-message-input" label="Enter Your chat" variant="outlined" />
+                                <TextField
+                                    value={message}
+                                    onChange={handleMessage}
+                                    onKeyDown={(e) => { if (e.key === "Enter") sendMessage(); }}
+                                    id="chat-message-input"
+                                    label="Enter Your chat"
+                                    variant="outlined"
+                                    size="small"
+                                />
                                 <Button variant='contained' onClick={sendMessage}>Send</Button>
                             </div>
 
