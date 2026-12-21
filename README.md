@@ -6,19 +6,6 @@ A full-stack video conferencing web application built with the MERN stack, WebRT
 - **Frontend:** https://videomeet-1-opih.onrender.com/
 - **Backend:** https://videomeet-nlj6.onrender.com *(first request on Render free tier may take ~30–50s to wake up)*
 
-## Features
-- User registration and login with bcrypt-hashed passwords and token-based session handling
-- Guest join flow for quick video calls without creating an account
-- Multi-peer WebRTC video and audio calling with camera/microphone toggle
-- Screen sharing during active calls
-- Real-time in-room chat with message history for active rooms and unread badge counter
-- Meeting history tracking for authenticated users
-
-## Tech Stack
-- **Frontend:** React 18, React Router 6, Material UI 5, Axios, Socket.IO Client
-- **Backend:** Node.js (ESM), Express 4, Socket.IO 4, Mongoose 8, bcrypt
-- **Database:** MongoDB
-
 ## Project Structure
 ```text
 ├── backend/
@@ -47,14 +34,6 @@ A full-stack video conferencing web application built with the MERN stack, WebRT
         ├── utils/withAuth.jsx
         └── environment.js
 ```
-
-## API Endpoints (`/api/v1/users`)
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/register` | Register a new user (`name`, `username`, `password`) |
-| `POST` | `/login` | Authenticate user and return a session token |
-| `POST` | `/add_to_activity` | Save a meeting code to user history (`token`, `meeting_code`) |
-| `GET` | `/get_all_activity` | Fetch meeting history for a user (`?token=...`) |
 
 ## Socket.IO Events
 - `join-call` — join a meeting room
