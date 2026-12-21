@@ -2,6 +2,10 @@
 
 A full-stack video conferencing web application built with the MERN stack, WebRTC, and Socket.IO.
 
+## Live Demo
+- **Frontend:** https://videomeet-1-opih.onrender.com/
+- **Backend:** https://videomeet-nlj6.onrender.com *(first request on Render free tier may take ~30–50s to wake up)*
+
 ## Features
 - User registration and login with bcrypt-hashed passwords and token-based session handling
 - Guest join flow for quick video calls without creating an account
